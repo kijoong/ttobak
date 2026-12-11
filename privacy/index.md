@@ -118,7 +118,7 @@ Summit Labs(이하 “개발자”)는 무료 교육 앱
 아래 연락처로 보내주시기 바랍니다.
 
 - 담당: Summit Labs 앱 운영자
-- 이메일: 문의이메일@example.com
+- 이메일: skjoong7@naver.com
 
 ## 10. 개인정보처리방침 변경
 
